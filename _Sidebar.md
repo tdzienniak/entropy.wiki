@@ -1,5 +1,7 @@
-[Home](https://github.com/tdzienniak/entropy/wiki)  
-[Concepts](https://github.com/tdzienniak/entropy/wiki/Concepts)  
-[Components](https://github.com/tdzienniak/entropy/wiki/Components)  
-[Entities](https://github.com/tdzienniak/entropy/wiki/Entities)  
-[Systems](https://github.com/tdzienniak/entropy/wiki/Systems)  
+- [Home](https://github.com/tdzienniak/entropy/wiki)  
+- [Concepts](https://github.com/tdzienniak/entropy/wiki/Concepts)  
+- [Components](https://github.com/tdzienniak/entropy/wiki/Components)  
+- [Entities](https://github.com/tdzienniak/entropy/wiki/Entities)  
+- [Systems](https://github.com/tdzienniak/entropy/wiki/Systems)  
+- In depth topics  
+  - [Pooling](https://github.com/tdzienniak/entropy/wiki/Pooling) 
