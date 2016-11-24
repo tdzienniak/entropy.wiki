@@ -3,6 +3,7 @@
 - [Components](https://github.com/tdzienniak/entropy/wiki/Components)
 - [Entities](https://github.com/tdzienniak/entropy/wiki/Entities)
 - [Systems and queries](https://github.com/tdzienniak/entropy/wiki/Systems-and-queries)
+- [Tricks, recipies and caveats](https://github.com/tdzienniak/entropy/wiki/Tricks,-recipies-and-caveats)
 - In depth topics  
   - [Pooling](https://github.com/tdzienniak/entropy/wiki/Pooling)
   - [Query mechanics](https://github.com/tdzienniak/entropy/wiki/Query-mechanics)
