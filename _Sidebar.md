@@ -8,3 +8,5 @@
 - In depth topics  
   - [Pooling](https://github.com/tdzienniak/entropy/wiki/Pooling)
   - [Query mechanics](https://github.com/tdzienniak/entropy/wiki/Query-mechanics)
+- Plugins
+  - [State](https://github.com/tdzienniak/entropy/wiki/State)
