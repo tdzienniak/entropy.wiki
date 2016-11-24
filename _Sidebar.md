@@ -2,7 +2,7 @@
 - [Concepts](https://github.com/tdzienniak/entropy/wiki/Concepts)
 - [Components](https://github.com/tdzienniak/entropy/wiki/Components)
 - [Entities](https://github.com/tdzienniak/entropy/wiki/Entities)
-- [Systems](https://github.com/tdzienniak/entropy/wiki/Systems)
+- [Systems and queries](https://github.com/tdzienniak/entropy/wiki/Systems-and-queries)
 - [Queries](https://github.com/tdzienniak/entropy/wiki/Queries)
 - In depth topics  
   - [Pooling](https://github.com/tdzienniak/entropy/wiki/Pooling) 
