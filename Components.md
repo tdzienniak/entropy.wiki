@@ -10,7 +10,7 @@ game.registerComponent({
 });
 ```
 
-If only thing you are doing in `onCreate` method is assigning properties from parameter object to properties of component, you can completly ommit `onCreate` method and Entropy will do all the hard work for you:
+If only thing you are doing in `onCreate` method is assigning properties from parameter object to properties of component, you can completly omit `onCreate` method and Entropy will do all the hard work for you:
 ```javascript
 game.registerComponent({
   type: 'Position',
