@@ -4,4 +4,5 @@
 - [Entities](https://github.com/tdzienniak/entropy/wiki/Entities)
 - [Systems and queries](https://github.com/tdzienniak/entropy/wiki/Systems-and-queries)
 - In depth topics  
-  - [Pooling](https://github.com/tdzienniak/entropy/wiki/Pooling) 
+  - [Pooling](https://github.com/tdzienniak/entropy/wiki/Pooling)
+  - [Query mechanics](https://github.com/tdzienniak/entropy/wiki/Query-mechanics)
