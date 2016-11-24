@@ -1,0 +1,1 @@
+Systems are places, where actual funcionality of game goes. They are used to do thing, for example update positions of entities, handling user input etc.
