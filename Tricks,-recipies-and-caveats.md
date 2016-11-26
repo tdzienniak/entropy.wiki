@@ -22,3 +22,11 @@ result.forEach(entity => {
   // do something with `entity`
 });
 ```
+
+### 2. Modifications of entities and engine state
+
+Modifications of entities (adding/removing components) and modifications of engine (adding/removing entities, adding/removing systems) are usually not immediate. They happen at the end of each frame, __after all systems have run__.
+
+However, if game loop is not running, changes are immediate. In case of entities, components modifications are immediate if and only if entity is not added to the engine or is in adding queue.
+
+__Example:__ we have two systems, `System1` and `System2`. `System2` updates after `System1` and they both operate on the same set of entities. When entities are modified in `System1`, `System2` will not see this changes in the same frame, but in the next.
