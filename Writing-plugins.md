@@ -1,5 +1,5 @@
 To extend possibilities of Entropy, you can write plugins. Plugin is a factory function, that takes one argument. This argument is an object, that has two properties:
-- `game` - game instace
+- `game` - game instance
 - `config` - object with config passed during creation of game instance
 
 It also has to have static property `prop`. This property name will be used to attach plugin instance to game instance and to get config values.
