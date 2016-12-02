@@ -4,6 +4,7 @@
 - [Entities](https://github.com/tdzienniak/entropy/wiki/Entities)
 - [Systems and queries](https://github.com/tdzienniak/entropy/wiki/Systems-and-queries)
 - [Creating and controlling the game](https://github.com/tdzienniak/entropy/wiki/Creating-and-controling-the-game)
+- [Writing plugins](https://github.com/tdzienniak/entropy/wiki/Writing-plugins)
 - [Tricks, recipies and caveats](https://github.com/tdzienniak/entropy/wiki/Tricks,-recipies-and-caveats)
 - In depth topics  
   - [Pooling](https://github.com/tdzienniak/entropy/wiki/Pooling)
