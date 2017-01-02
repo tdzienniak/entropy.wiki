@@ -16,6 +16,18 @@ for (let i = 0; i < result.length; i++) {
 }
 ```
 
+You can also use `while` loop:
+```javascript
+let entity;
+let i = 0;
+
+while (entity = result.entities[i]) {
+  // do something with entity
+  
+  i++;
+}
+```
+
 If you know, that the query result will always contain small number of entitities, you can use `forEach` method, which is less performant, but looks cleaner:
 ```javascript
 result.forEach(entity => {
