@@ -1,1 +1,1 @@
-_Entropy © 2013-2017_
+_Entropy_
