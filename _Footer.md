@@ -1,1 +1,1 @@
-_Entropy_
+_Entropy - entity system game framework_
