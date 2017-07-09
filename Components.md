@@ -2,7 +2,7 @@ Component is a bag of data. No actual functionality will ever go here. This data
 
 - Position (x, y) - we have to know, where the ball is (it's not quantum mechanics, so this is actually well defined)
 - Velocity (vx, vy) - every moving object has it
-- Radius (r) - very importatnt property of all circles and balls
+- Radius (r) - very important property of all circles and balls
 - Sprite (texture) - ball's look
 
 These components will be used to describe ball entity (more on this later). But before you can add component to entity, you have to register it:
