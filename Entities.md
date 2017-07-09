@@ -1,4 +1,4 @@
-Entities are like game objects, but not exactly. In most game engines game object implements some funcionality, for example `update` method, that describes what to do with game objects of some type. Entities don't do anything, they are just bags of components. Only thing you can do with entity is to add or remove components. Let's stick to our bouncing balls game example. The most important entity will be of course Ball entity:
+Entities are like game objects, but not exactly. In most game engines game object implements some functionality, for example `update` method, that describes what to do with game objects of some type. Entities don't do anything, they are just bags of components. Only thing you can do with entity is to add or remove components. Let's stick to our bouncing balls game example. The most important entity will be of course Ball entity:
 
 ```javascript
 game.registerEntity({
