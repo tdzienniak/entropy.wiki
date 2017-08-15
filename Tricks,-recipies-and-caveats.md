@@ -4,7 +4,7 @@ Object returned from `getEntities` method is __not__ an array. So:
 ```javascript
 const result = game.getEntities(query);
 
-result.lenght !== result.entities.length;
+result.length !== result.entities.length;
 ```
 
 Generaly the most performant way to iterate over entites is to use `for` loop:
